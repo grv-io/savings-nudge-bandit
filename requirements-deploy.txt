@@ -1,0 +1,10 @@
+# Only what the live API needs (the full research setup is in requirements.txt).
+# xgboost-cpu is the same library without the GPU libraries, so the build is much smaller.
+fastapi==0.168.4
+uvicorn==0.58.0
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==27.0.0
+scipy==1.18.1
+scikit-learn==1.10.0
+xgboost-cpu==3.5.0

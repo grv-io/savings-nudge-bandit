@@ -1,0 +1,6 @@
+strategy,accept_rate_mean,accept_rate_std,regret_per_100_mean,regret_per_100_std,saved_inr_per_year_mean,saved_inr_per_year_std,pct_of_oracle_savings_mean
+oracle,0.286,0.0027,0.0,0.0,20999.5866,1039.2903,100.0
+always_round_up,0.2208,0.0104,6.5105,0.9352,5570.9453,486.7083,26.5288
+eps_greedy_0.1,0.2099,0.0039,7.56,0.1569,17756.6535,671.8687,84.5572
+ucb1,0.1751,0.0033,11.0854,0.2035,15821.5326,523.2953,75.3421
+random,0.1488,0.0019,13.7333,0.2831,14352.6021,470.8643,68.3471

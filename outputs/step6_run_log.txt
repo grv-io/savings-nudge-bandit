@@ -1,0 +1,53 @@
+using k_habit=200, k_money=200 (chosen on validation in step 5)
+seed 0 done (69s)
+seed 1 done (137s)
+seed 2 done (201s)
+seed 3 done (266s)
+seed 4 done (333s)
+seed 5 done (397s)
+seed 6 done (465s)
+seed 7 done (524s)
+seed 8 done (585s)
+seed 9 done (645s)
+                      accept_rate_mean  regret_per_100_mean  regret_per_100_std  regret_first100_per_100_mean  regret_last_quarter_per_100_mean  regret_inr_per_100_mean  saved_inr_per_year_mean  pct_of_best_possible_savings  grown_steady_7pct_inr_mean  grown_market_p10_inr_mean  grown_market_p50_inr_mean  grown_market_p90_inr_mean
+strategy                                                                                                                                                                                                                                                                                                                                    
+oracle                           0.291                0.000               0.000                         0.000                             0.000                 1759.611                19522.937                        52.512                   41654.515                  37289.731                  43496.419                  50619.665
+thompson_xgb                     0.247                4.336               0.208                         5.331                             3.738                 2180.807                15735.330                        42.324                   33544.675                  30041.526                  35003.888                  40692.787
+model_greedy                     0.242                4.895               0.301                         4.969                             4.866                 2236.583                15081.954                        40.567                   32174.085                  28800.175                  33594.026                  39094.161
+always_round_up                  0.224                6.668               0.406                         6.756                             6.549                 3131.477                 5543.034                        14.909                   11819.780                  10587.970                  12335.644                  14342.720
+eps_greedy_0.1                   0.214                7.675               0.201                        12.933                             6.042                 2070.574                16545.194                        44.502                   35236.471                  31560.000                  36737.990                  42661.346
+thompson_habit                   0.203                8.776               0.186                        13.253                             6.594                 2124.565                16046.814                        43.162                   34167.891                  30610.877                  35618.036                  41344.071
+eps_greedy_0.1_money             0.192                9.875               0.264                        13.050                             9.529                 1679.293                21184.982                        56.982                   44971.022                  40372.002                  46758.336                  54034.475
+ucb1                             0.178               11.235               0.216                        13.585                            10.183                 2205.290                15127.124                        40.688                   32236.169                  28871.539                  33627.570                  39079.107
+oracle_money                     0.174               11.665               0.345                        11.539                            11.837                    0.000                37178.143                       100.000                   79311.431                  71023.815                  82808.934                  96334.184
+random                           0.150               14.079               0.352                        14.041                            14.145                 2314.480                13833.688                        37.209                   29510.251                  26415.229                  30810.655                  35854.508
+thompson_xgb_money               0.150               14.090               0.417                        14.326                            14.094                  317.080                34159.774                        91.881                   72842.081                  65242.436                  76026.404                  88399.814
+model_greedy_money               0.148               14.321               0.441                        14.236                            14.541                  331.048                33909.658                        91.209                   72335.787                  64777.007                  75524.646                  87856.057
+thompson_money                   0.146               14.475               0.339                        16.965                            13.752                  699.180                30703.778                        82.586                   65357.589                  58576.407                  68111.718                  79023.341
+ucb1_money                       0.121               16.976               0.412                        15.198                            16.932                  830.734                29344.130                        78.928                   62414.172                  55930.109                  65008.231                  75368.060
+part 1 done (655s)
+robustness taste_sd=0.3 done (716s)
+robustness taste_sd=0.6 done (775s)
+robustness taste_sd=1.0 done (832s)
+robustness taste_sd=1.5 done (891s)
+taste_sd              0.3    0.6    1.0    1.5
+strategy                                      
+always_round_up      3.33   6.75  13.32  22.60
+model_greedy         1.30   5.12  12.00  21.95
+model_greedy_money  10.75  13.74  19.93  28.34
+oracle_money        10.10  11.34  13.54  15.65
+thompson_habit       7.40   8.56  10.22  11.31
+thompson_money      12.10  14.12  17.89  22.17
+thompson_xgb         1.51   4.42   9.60  16.54
+thompson_xgb_money  10.80  13.56  19.17  26.86
+taste_sd              0.3    0.6    1.0    1.5
+strategy                                      
+always_round_up      16.6   15.2   12.9   10.6
+model_greedy         43.2   37.8   31.2   23.6
+model_greedy_money   97.0   92.5   85.9   79.7
+oracle_money        100.0  100.0  100.0  100.0
+thompson_habit       40.8   42.6   46.1   50.7
+thompson_money       81.5   82.1   84.4   86.8
+thompson_xgb         43.4   39.8   35.4   31.1
+thompson_xgb_money   96.1   92.4   87.8   83.8
+all done (892s)

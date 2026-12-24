@@ -1,0 +1,6 @@
+strategy,accept_rate_mean,regret_per_100_mean,regret_per_100_std
+always_round_up,0.2176,6.3231,0.5448
+thompson_prior_15pct_x2,0.207,7.3896,0.1748
+eps_greedy_0.1,0.2069,7.4412,0.4485
+thompson_prior_15pct_x5,0.2042,7.6062,0.3036
+thompson_habit,0.1966,8.487,0.3401

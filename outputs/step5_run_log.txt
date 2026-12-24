@@ -1,0 +1,48 @@
+customers: 300 train, 150 validation, 458 test
+model: {'auc_xgboost': 0.6332, 'auc_ceiling_true_probs': 0.7069, 'mean_predicted': 0.1521, 'mean_actual': 0.1507, 'brier_xgboost': 0.1242, 'auc_lookup_table': 0.6382, 'train_rows': 620402, 'val_rows': 309352}
+seed 0 done (73s)
+seed 1 done (142s)
+                          regret_per_100_mean  regret_inr_per_100_mean
+strategy                                                              
+thompson_xgb_k200                       3.507                 2073.895
+thompson_xgb_k100                       3.542                 2063.839
+thompson_xgb_k500                       3.604                 2096.313
+thompson_xgb_k1000                      3.702                 2097.167
+thompson_xgb_k50                        3.852                 2064.965
+thompson_xgb_k20                        4.596                 2041.668
+thompson_xgb_k10                        5.341                 2036.840
+thompson_xgb_k5                         5.869                 2029.604
+thompson_xgb_k1                         6.028                 2005.141
+thompson_xgb_k2                         6.080                 2031.223
+thompson_xgb_k1_money                  10.696                  825.666
+thompson_xgb_k2_money                  11.408                  698.462
+thompson_xgb_k5_money                  12.209                  558.792
+thompson_xgb_k10_money                 12.655                  480.906
+thompson_xgb_k20_money                 13.068                  421.215
+thompson_xgb_k50_money                 13.484                  367.643
+thompson_xgb_k100_money                13.619                  346.938
+thompson_xgb_k200_money                13.768                  342.124
+thompson_xgb_k500_money                13.912                  353.793
+thompson_xgb_k1000_money               13.986                  360.587
+chosen on validation: k_habit=200, k_money=200
+seed 0 done (76s)
+seed 1 done (146s)
+seed 2 done (220s)
+seed 3 done (294s)
+seed 4 done (366s)
+                             accept_rate_mean  regret_per_100_mean  regret_per_100_std  regret_inr_per_100_mean  regret_inr_per_100_std  saved_inr_per_year_mean  pct_of_best_possible_savings
+strategy                                                                                                                                                                                      
+oracle                                  0.290                0.000               0.000                 1764.423                  75.457                19575.962                        52.111
+thompson_xgb_k200                       0.247                4.365               0.222                 2193.864                  30.018                15897.637                        42.320
+model_greedy                            0.241                4.941               0.307                 2250.660                  30.949                15203.640                        40.472
+always_round_up                         0.225                6.569               0.429                 3135.617                  49.572                 5619.182                        14.958
+thompson_global_prior                   0.216                7.412               0.185                 2077.326                  44.156                16690.610                        44.430
+eps_greedy_0.1                          0.215                7.484               0.173                 2077.051                  29.785                16601.566                        44.193
+thompson_habit                          0.204                8.677               0.206                 2131.048                  35.211                16128.610                        42.934
+eps_greedy_0.1_money                    0.192                9.841               0.361                 1671.467                  35.776                21382.369                        56.920
+oracle_money                            0.173               11.674               0.439                    0.000                   0.000                37565.725                       100.000
+thompson_global_prior_money             0.156               13.398               0.389                  734.380                   8.801                30839.712                        82.095
+thompson_xgb_k200_money                 0.150               14.024               0.427                  314.803                  12.070                34523.430                        91.901
+model_greedy_money                      0.148               14.234               0.426                  325.972                  14.032                34322.161                        91.366
+thompson_money                          0.146               14.410               0.440                  698.759                  14.012                31059.824                        82.681
+ucb1_money                              0.122               16.879               0.475                  820.660                  17.883                29895.352                        79.581

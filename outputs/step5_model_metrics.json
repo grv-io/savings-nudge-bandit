@@ -1,0 +1,10 @@
+{
+  "auc_xgboost": 0.6332228215239225,
+  "auc_ceiling_true_probs": 0.7069144277955435,
+  "mean_predicted": 0.15210266411304474,
+  "mean_actual": 0.1506697871680157,
+  "brier_xgboost": 0.12416577339172363,
+  "auc_lookup_table": 0.6381953077261626,
+  "train_rows": 620402,
+  "val_rows": 309352
+}

@@ -1,0 +1,8 @@
+strategy,regret_per_100_mean,regret_per_100_std,regret_inr_per_100_mean,pct_of_best_possible_savings
+thompson_xgb_k5,9.1172,0.7568,3193.6627,50.1978
+thompson_habit,11.3082,0.6233,3086.2241,50.7092
+oracle_money,15.6511,0.9399,0.0,100.0
+thompson_xgb_k200,16.5293,2.432,4357.5667,31.2374
+thompson_xgb_k5_money,21.0111,1.5092,816.3204,88.2399
+thompson_money,22.248,1.5527,889.7927,86.9503
+thompson_xgb_k200_money,26.8703,1.7354,1107.4414,83.9491
